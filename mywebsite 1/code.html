@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Mahendra Bhusari - Anesthesiologist | Bhusari Hospital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            color: #333; 
+        }
+        header { 
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); 
+            color: white; 
+            padding: 30px 20px; 
+            text-align: center; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+            border-bottom: 5px solid #ff6b6b; 
+        }
+        header h1 { 
+            margin: 0; 
+            font-size: 2.5em; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3); 
+        }
+        header p { 
+            margin: 10px 0 0; 
+            font-size: 1.2em; 
+        }
+        .container { 
+            max-width: 1200px; 
+            margin: 20px auto; 
+            padding: 20px; 
+            background-color: rgba(255, 255, 255, 0.95); 
+            border-radius: 15px; 
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2); 
+            backdrop-filter: blur(10px); 
+        }
+        .doctor-info { 
+            display: flex; 
+            align-items: center; 
+            margin-bottom: 30px; 
+            padding: 20px; 
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); 
+            border-radius: 15px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+        }
+        .doctor-photo { 
+            width: 150px; 
+            height: 150px; 
+            border-radius: 50%; 
+            background-color: #ddd; 
+            margin-right: 30px; 
+            border: 5px solid #fff; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+            transition: transform 0.3s ease; 
+        }
+        .doctor-photo:hover { 
+            transform: scale(1.05); 
+        }
+        .doctor-details h1 { 
+            margin: 0; 
+            color: #333; 
+            font-size: 2em; 
+        }
+        .doctor-details p { 
+            margin: 5px 0; 
+            font-size: 1.1em; 
+        }
+        .icons { 
+            margin-top: 15px; 
+        }
+        .icons a { 
+            margin-right: 20px; 
+            color: #ff6b6b; 
+            font-size: 28px; 
+            text-decoration: none; 
+            transition: color 0.3s ease, transform 0.3s ease; 
+        }
+        .icons a:hover { 
+            color: #d63031; 
+            transform: scale(1.2); 
+        }
+        .section { 
+            margin-bottom: 30px; 
+            padding: 20px; 
+            background: rgba(255, 255, 255, 0.8); 
+            border-radius: 10px; 
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+            transition: box-shadow 0.3s ease; 
+        }
+        .section:hover { 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+        }
+        .section h2 { 
+            color: #ff6b6b; 
+            border-bottom: 3px solid #ff9a9e; 
+            padding-bottom: 10px; 
+            margin-bottom: 15px; 
+        }
+        ul { 
+            list-style-type: none; 
+            padding: 0; 
+        }
+        ul li { 
+            padding: 5px 0; 
+            position: relative; 
+            padding-left: 25px; 
+        }
+        ul li:before { 
+            content: "💉"; 
+            position: absolute; 
+            left: 0; 
+        }
+        form { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 15px; 
+        }
+        form label { 
+            font-weight: bold; 
+            color: #333; 
+        }
+        form input, form textarea { 
+            padding: 12px; 
+            border: 2px solid #ddd; 
+            border-radius: 8px; 
+            transition: border-color 0.3s ease; 
+        }
+        form input:focus, form textarea:focus { 
+            border-color: #ff6b6b; 
+            outline: none; 
+        }
+        form button { 
+            grid-column: span 2; 
+            padding: 15px; 
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); 
+            color: white; 
+            border: none; 
+            border-radius: 8px; 
+            cursor: pointer; 
+            font-size: 1.1em; 
+            transition: background 0.3s ease, transform 0.3s ease; 
+        }
+        form button:hover { 
+            background: linear-gradient(135deg, #fecfef 0%, #ff9a9e 100%); 
+            transform: translateY(-2px); 
+        }
+        footer { 
+            text-align: center; 
+            padding: 20px; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            color: white; 
+            margin-top: 20px; 
+            box-shadow: 0 -4px 8px rgba(0,0,0,0.1); 
+        }
+        @media (max-width: 768px) { 
+            .doctor-info { 
+                flex-direction: column; 
+                text-align: center; 
+            } 
+            .doctor-photo { 
+                margin-right: 0; 
+                margin-bottom: 20px; 
+            } 
+            form { 
+                grid-template-columns: 1fr; 
+            } 
+            form button { 
+                grid-column: span 1; 
+            } 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bhusari Hospital</h1>
+        <p>Your Health, Our Priority</p>
+    </header>
+    <div class="container">
+        <div class="doctor-info">
+            <div class="doctor-photo">
+                <!-- Placeholder for photo -->
+                <img src="https://via.placeholder.com/150" alt="Dr. Mahendra Bhusari">
+            </div>
+            <div class="doctor-details">
+                <h1>Dr. Mahendra Bhusari</h1>
+                <p><strong>Specialty:</strong> Anesthesiologist</p>
+                <p><strong>Location:</strong> Bhusari Hospital, Jhansi, UP</p>
+                <p><strong>Experience:</strong> 15+ years</p>
+                <p><strong>Education:</strong> MBBS, MD in Anesthesiology</p>
+                <div class="icons">
+                    <a href="https://wa.me/6266501670" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="tel:6266501670" title="Call"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="section">
+            <h2>About Dr. Mahendra Bhusari</h2>
+            <p>Dr. Mahendra Bhusari is a highly skilled anesthesiologist with over 15 years of experience in providing comprehensive anesthesia care. He specializes in perioperative care, pain management, and critical care anesthesia. Dr. Bhusari is committed to ensuring patient safety and comfort during surgical procedures.</p>
+        </div>
+        <div class="section">
+            <h2>Specializations</h2>
+            <ul>
+                <li>General Anesthesia</li>
+                <li>Regional Anesthesia</li>
+                <li>Pain Management</li>
+                <li>Critical Care</li>
+            </ul>
+        </div>
+        <div class="section">
+            <h2>Education & Qualifications</h2>
+            <ul>
+                <li>MBBS from [University Name]</li>
+                <li>MD in Anesthesiology from [University Name]</li>
+                <li>Fellowship in Pain Management</li>
+            </ul>
+        </div>
+        <div class="section">
+            <h2>Experience</h2>
+            <p>Dr. Bhusari has worked at leading hospitals, including Bhusari Hospital, where he has performed thousands of successful anesthesia procedures. He is known for his expertise in handling complex cases and his dedication to patient-centered care.</p>
+        </div>
+        <div class="section">
+            <h2>Book an Appointment</h2>
+            <form action="mailto:ap4996452@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+                
+                <label for="date">Preferred Date:</label>
+                <input type="date" id="date" name="date" required>
+                
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+                
+                <button type="submit">Submit Appointment Request</button>
+            </form>
+        </div>
+        <div class="section">
+            <h2>Feedback</h2>
+            <form action="mailto:ap4996452@gmail.com" method="post" enctype="text/plain">
+                <label for="feedback-name">Name:</label>
+                <input type="text" id="feedback-name" name="name" required>
+                
+                <label for="feedback-email">Email:</label>
+                <input type="email" id="feedback-email" name="email" required>
+                
+                <label for="feedback-message">Your Feedback:</label>
+                <textarea id="feedback-message" name="message" rows="4" required></textarea>
+                
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2023 Bhusari Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>
